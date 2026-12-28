@@ -1,0 +1,15 @@
+.venv/
+.env*
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
+data/
+runs/
+experience_yolo/
+.yolo-training/
+*.keras
+*.h5
+*.zip
+*.log
+*.key
+kaggle.json
